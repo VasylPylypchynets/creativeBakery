@@ -10,7 +10,7 @@
   &__link {
     text-decoration: none;
     color: $color-black;
-    transition: all 0.1s ease-in-out;
+    transition: $transition-fast;
 
     &:hover {
       color: $color-accent-orange;
@@ -18,9 +18,9 @@
 
     &-contact {
       text-transform: uppercase;
-      font-weight: 500;
-      line-height: 16px;
-      letter-spacing: 2%;
+      font-weight: $font-weight-medium;
+      line-height: $line-height-compact;
+      letter-spacing: $letter-spacing-wide;
       color: inherit;
     }
   }
@@ -29,9 +29,9 @@
     position: relative;
     display: flex;
     justify-content: space-between;
-    gap: 4px;
+    gap: $spacing-xs;
     align-items: center;
-    padding-bottom: 8px;
+    padding-bottom: $spacing-sm;
     color: $color-accent-orange;
     overflow: hidden;
     transition: transform 0.3s ease-in-out;

@@ -17,7 +17,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 24px;
+    gap: $spacing-lg;
     margin-bottom: 56px;
 
     @include on-tablet {
@@ -67,7 +67,7 @@
       'cookies cookies';
 
     @include on-tablet {
-      gap: 24px;
+      gap: $spacing-lg;
       grid-template-columns: repeat(8, 1fr);
       grid-template-areas:
         'cake1 cake1 cake1 cake1 cake2 cake2 cake2 cake2'
@@ -90,7 +90,7 @@
   &__about-us {
     display: flex;
     flex-direction: column;
-    gap: 64px;
+    gap: $spacing-3xl;
     background-image: url(../images/about-us/crumbs-bg.png);
     background-position: center;
     background-size: cover;
@@ -109,7 +109,7 @@
     &-data {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: $spacing-sm;
 
       &-title {
         font-weight: 400;
@@ -145,12 +145,12 @@
   &__top-wrapper {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: $spacing-xl;
 
     @include on-tablet {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
-      gap: 24px;
+      gap: $spacing-lg;
       grid-template-areas: 'a-title a-title a-title a-title a-description a-description a-description a-description';
     }
   }
@@ -163,7 +163,7 @@
     @include on-tablet {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
-      gap: 24px;
+      gap: $spacing-lg;
       grid-template-areas:
         'foundation foundation foundation foundation stores stores stores  stores'
         'companies companies companies companies clients clients clients clients';

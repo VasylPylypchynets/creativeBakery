@@ -1,6 +1,6 @@
 .top-bar {
   @include on-mobile {
-    padding: 16px;
+    padding: $spacing-md;
   }
 
   @include on-desktop {

@@ -19,8 +19,8 @@
     background-image: url(../images/header/icon-close.png);
     background-size: cover;
     background-position: center;
-    height: 24px;
-    width: 24px;
+    height: $icon-size-sm;
+    width: $icon-size-sm;
   }
 
   &__nav {
@@ -34,7 +34,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 24px;
+    gap: $spacing-lg;
   }
 
   &__logo {

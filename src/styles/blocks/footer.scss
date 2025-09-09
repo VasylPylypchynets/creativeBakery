@@ -2,13 +2,13 @@
   background-color: $color-black;
 
   &__container {
-    gap: 24px;
+    gap: $spacing-lg;
     padding: 61px 16px 56px;
 
     @include on-tablet {
       padding: 88px 44px;
       display: grid;
-      gap: 24px;
+      gap: $spacing-lg;
       grid-template-columns: repeat(8, 1fr);
       grid-template-areas:
         "menu menu menu menu contact-us contact-us contact-us contact-us"
@@ -27,7 +27,7 @@
   &__menu {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: $spacing-2xl;
     padding-bottom: 64px;
     grid-area: menu;
 
@@ -48,7 +48,7 @@
   &__contact-us {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: $spacing-2xl;
     padding-bottom: 40px;
     grid-area: contact-us;
 
@@ -57,7 +57,7 @@
     }
 
     @include on-desktop {
-      gap: 40px;
+      gap: $spacing-2xl;
     }
 
     &-title {
@@ -70,34 +70,34 @@
   &__links {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: $spacing-2xl;
     grid-area: links;
 
     @include on-tablet {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
-      gap: 24px;
+      gap: $spacing-lg;
       grid-template-areas: "social-media social-media social-media social-media copyright copyright copyright copyright";
     }
   }
 
   &__icon {
     color: $color-accent-orange;
-    transition: all 0.3s ease-in-out;
+    transition: $transition-normal;
   }
 
   &__social-media {
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    gap: 32px;
+    gap: $spacing-xl;
     grid-area: social-media;
 
     &-link {
-      transition: all 0.3s ease-in-out;
+      transition: $transition-normal;
 
       &:hover {
-        transform: scale(1.05);
+        transform: scale($scale-active-up);
       }
 
       &:hover .footer__icon {

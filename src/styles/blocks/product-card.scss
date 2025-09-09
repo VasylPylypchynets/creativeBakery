@@ -1,21 +1,21 @@
 .product-card {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: $spacing-md;
   width: auto;
   transition: all 0.3s ease-out;
 
   &:hover {
-    transform: scale(1.02);
+    transform: scale($scale-hover);
   }
 
   &__img {
-    border-radius: 8px;
+    border-radius: $border-radius-sm;
     width: 100%;
     height: auto;
     filter: blur(5px);
     opacity: 0;
-    transition: all 0.3s ease-in-out;
+    transition: $transition-normal;
 
     &--loaded {
       filter: blur(0);
@@ -25,9 +25,9 @@
 
   &__title {
     align-self: flex-start;
-    font-weight: 500;
-    line-height: 16px;
-    letter-spacing: 2%;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-compact;
+    letter-spacing: $letter-spacing-wide;
     color: $color-grey;
     text-align: left;
     margin: 0;
@@ -38,29 +38,34 @@
     text-align: left;
     padding: 0;
     margin: 0;
-    line-height: 24px;
+    line-height: $line-height-normal;
+  }
+
+  &__order-button-link {
+    display: flex;
+    justify-content: space-between;
+    gap: $spacing-xs;
+    align-items: center;
+    align-self: flex-start;
+    color: $color-accent-orange;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-compact;
+    letter-spacing: $letter-spacing-wide;
+    text-transform: uppercase;
+    text-decoration: none;
   }
 
   &__order-button {
-    display: flex;
-    justify-content: space-between;
-    gap: 4px;
-    align-items: center;
-    align-self: flex-start;
+    width: 80px;
     border: none;
-    color: $color-accent-orange;
-    font-weight: 500;
-    line-height: 16px;
-    letter-spacing: 2%;
-    transition: all 0.3s ease-in-out;
+    transition: $transition-normal;
     background-color: transparent;
     cursor: pointer;
-    text-transform: uppercase;
     padding: 0;
 
     &:active {
       color: $color-dark-orange;
-      transform: scale(0.95);
+      transform: scale($scale-active-small);
     }
 
     &:hover .product-card__order-icon {
